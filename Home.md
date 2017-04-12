@@ -1,4 +1,4 @@
-'interference.cc' creates root files containing a workspace with the parameters describing the interference between different aTGC contributions. These workspaces are needed by the signal estimation code. Inputfiles are TTrees in a 'Input' folder. The created root-files have to be copied to the Input folder in the directory of the signal estimation code.  
+`interference.cc` creates root files containing a workspace with the parameters describing the interference between different aTGC contributions. These workspaces are needed by the signal estimation code. Inputfiles are TTrees in a `Input` folder. The created root-files have to be copied to the `Input` folder in the directory of the signal estimation code.  
 
 use CMSSW_7_4_6  
 clone the repository with  
