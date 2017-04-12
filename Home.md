@@ -6,7 +6,7 @@ clone the repository with
 
 run with  
     `root -l 'interference.cc("{channel}","{WV}")'`
-where `{channel}` is el or mu and `{WV}` is WW or WZ.
+where `{channel}` is `el` or `mu` and `{WV}` is `WW` or `WZ`.
 
 
 
