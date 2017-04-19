@@ -5,7 +5,7 @@ clone the repository with
     `git clone https://github.com/undeo/aTGC2017-GeneratorLevel.git`  
 
 run with  
-    `root -l 'interference.cc("{channel}","{WV}")'`
+    `root -l -b 'interference.cc("{channel}","{WV}")'`
 where `{channel}` is `el` or `mu` and `{WV}` is `WW` or `WZ`.
 
 
