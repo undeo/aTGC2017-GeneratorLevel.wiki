@@ -10,4 +10,4 @@ where `{channel}` is `el` or `mu` and `{WV}` is `WW` or `WZ`.
 
 
 
-`read_lhe_WW.cc` and `read_lhe_WZ.cc` process the generated lhe files and creates the TTrees used for interference.cc.
+`read_lhe_WW.cc` and `read_lhe_WZ.cc` process the previously generated lhe files and creates the TTrees used for interference.cc.
